@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:mix="http://www.loc.gov/mix/v20" xmlns:xlink="http://www.w3.org/1999/xlink" OBJID="+Z329209808" LABEL="Grazer Tagespost" TYPE="text">
+  
+
+  <!-- METS HEADER - Metadaten über die METS-Datei -->
+  <mets:metsHdr CREATEDATE="2025-04-10T14:27:36" LASTMODDATE="2025-04-17T09:00:00" RECORDSTATUS="work in progress">
+    <mets:agent ROLE="CREATOR" TYPE="ORGANIZATION">
+      <mets:name>ANNO / Österreichische Nationalbibliothek</mets:name>
+      <mets:note>Responsible for the creation of the METS file</mets:note>
+    </mets:agent>
+    <mets:agent ROLE="EDITOR" TYPE="INDIVIDUAL">
+      <mets:name>Max Bücherwurm</mets:name>
+      <mets:note>Edited the METS file</mets:note>
+    </mets:agent>
+    <mets:altRecordID TYPE="local">123456789</mets:altRecordID>
+    <mets:altRecordID TYPE="system">987654321</mets:altRecordID>
+    <mets:note>METS Prototype</mets:note>
+  </mets:metsHdr>
+ 
+
+  <!-- Descriptive Metadata Section -->
+  <mets:dmdSec ID="DMD1">
+    <mets:mdWrap MDTYPE="MODS">
+      <mets:xmlData>
+      <mods:mods xmlns:mods="http://www.loc.gov/mods/v3"></mods:mods>
+        <mods:mods>
+          <mods:titleInfo>
+            <mods:title>Curliste Karlsbad</mods:title>
+            <mods:subTitle><!-- Titelzusatz hier möglich --></mods:subTitle>
+          </mods:titleInfo>
+          <mods:identifier type="barcode">+Z329209808</mods:identifier>
+          <mods:originInfo>
+            <mods:dateIssued>1894</mods:dateIssued>
+            <mods:dateIssued>1894</mods:dateIssued>
+            <mods:dateIssued>1894-02-01</mods:dateIssued>
+            <mods:dateIssued>1894-09-21</mods:dateIssued>
+            <mods:issuance>daily</mods:issuance>
+            <mods:place>
+              <mods:placeTerm type="text">Karlovy Vary (Karlsbad)</mods:placeTerm>
+            </mods:place>
+          </mods:originInfo>
+          <mods:publisher>Franieck</mods:publisher>
+          <mods:subject>
+            <mods:topic>Tageszeitung</mods:topic>
+            <mods:topic>Kur</mods:topic>
+          </mods:subject>
+          <mods:language>
+            <mods:languageTerm type="gnd" authority="4113292-0">ger</mods:languageTerm>
+          </mods:language>
+          <mods:note type="kooperation">Kooperationspartner bei der Digitalisierung: Google</mods:note>
+          <mods:note type="hinweis"><!-- Hinweise hier möglich --></mods:note>
+        </mods:mods>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:dmdSec>
+
+  <!-- Filesection - hier werden die einzelnen Files eines Bandes/Barcodes angeführt -->
+  <mets:fileSec>
+
+    <!-- Filegroup Images (DEFAULT) -->
+    <mets:fileGrp USE="DEFAULT" GROUPID="GROUPID01">
+      
+      <!-- Jahrestitelblatt (beginnt im Band auf S. 5) -->
+      <mets:file ID="file_clk1894_0005" MIMETYPE="image/jp2" ADMID="MIX0005">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/00000005.jp2" LOCTYPE="URL" /> 
+      </mets:file>
+      <mets:file ID="file_clk1894_0006" MIMETYPE="image/jp2" ADMID="MIX0006">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/00000006.jp2" LOCTYPE="URL" /> 
+      </mets:file>
+      <mets:file ID="file_clk1894_0007" MIMETYPE="image/jp2" ADMID="MIX0007">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/00000007.jp2" LOCTYPE="URL" /> 
+      </mets:file>
+      <mets:file ID="file_clk1894_0008" MIMETYPE="image/jp2" ADMID="MIX0008">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/00000008.jp2" LOCTYPE="URL" /> 
+      </mets:file>
+      <mets:file ID="file_clk1894_0009" MIMETYPE="image/jp2" ADMID="MIX0009">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/00000009.jp2" LOCTYPE="URL" /> 
+      </mets:file>
+      <mets:file ID="file_clk1894_0010" MIMETYPE="image/jp2" ADMID="MIX010">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/00000010.jp2" LOCTYPE="URL" /> 
+      </mets:file>
+      <!-- .... -->
+      <!-- Repeat for all pages until 00000111.jp2 -->
+      <!-- .... -->
+      <mets:file ID="file_clk18940201_0111" MIMETYPE="image/jp2" ADMID="MIX0111">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/00000111.jp2" LOCTYPE="URL" /> 
+      </mets:file>
+      <mets:file ID="file_clk18940201_0112" MIMETYPE="image/jp2" ADMID="MIX0112">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/00000112.jp2" LOCTYPE="URL" />
+      </mets:file>
+      <mets:file ID="file_clk18940201_0113" MIMETYPE="image/jp2" ADMID="MIX0113">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/00000113.jp2" LOCTYPE="URL" />
+      </mets:file>
+      <mets:file ID="file_clk18940201_0114" MIMETYPE="image/jp2" ADMID="MIX0114">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/00000114.jp2" LOCTYPE="URL" />
+      </mets:file>
+      <!-- Repeat for all pages -->
+      <!-- .... -->
+    </mets:fileGrp>
+
+    <!-- Filegroup Thumbnails -->
+    <mets:fileGrp USE="THUMBS" GROUPID="GROUPID02">
+      <!-- ... -->
+      <!-- All previews files above here -->
+      <mets:file ID="pv_clk18940201_0111" MIMETYPE="image/png">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/thumbnails/00000111.png" LOCTYPE="URL" /> 
+      </mets:file>
+      <mets:file ID="pv_clk18940201_0112" MIMETYPE="image/png">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/thumbnails/00000112.png" LOCTYPE="URL" />
+      </mets:file>
+      <mets:file ID="pv_clk18940201_0113" MIMETYPE="image/png">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/thumbnails/00000113.png" LOCTYPE="URL" />
+      </mets:file>
+      <mets:file ID="pv_clk18940201_0114" MIMETYPE="image/png">
+        <mets:FLocat xlink:href="/path/to/+Z329209808/thumbnails/00000114.png" LOCTYPE="URL" />
+      </mets:file>
+      <!-- Repeat for all pages -->
+      <!-- .... -->
+    </mets:fileGrp>
+
+    <!-- Filegroup ALTO -->
+    <mets:fileGrp USE="alto" GROUPID="GROUPID03">
+      <!-- ... -->
+      <!-- All previews files above here -->
+      <mets:file ID="alto_clk18940201_0111" MIMETYPE="application/alto+xml" >
+        <!-- Links sind Dummies -->
+        <mets:FLocat xlink:href="/path/to/+Z329209808/alto/00000111.xml" LOCTYPE="URL" /> 
+      </mets:file>
+      <mets:file ID="alto_clk18940201_0112" MIMETYPE="application/alto+xml" >
+        <mets:FLocat xlink:href="/path/to/+Z329209808/alto/00000112.xml" LOCTYPE="URL" />
+      </mets:file>
+      <mets:file ID="alto_clk18940201_0113" MIMETYPE="application/alto+xml" >
+        <mets:FLocat xlink:href="/path/to/+Z329209808/alto/00000113.xml" LOCTYPE="URL" />
+      </mets:file>
+      <mets:file ID="alto_clk18940201_0114" MIMETYPE="application/alto+xml" >
+        <mets:FLocat xlink:href="/path/to/+Z329209808/alto/00000114.xml" LOCTYPE="URL" />
+      </mets:file>
+      <!-- Repeat for pages -->
+      <!-- .... -->
+    </mets:fileGrp>
+
+  </mets:fileSec>
+
+  <!-- Logische Strukturabbildung-->
+  <mets:structMap TYPE="LOGICAL">
+		
+    <!-- <mets:div TYPE="newspaper" LABEL="Karlsbader Kurliste"> sinnvoll??? -->
+    <mets:div TYPE="year" LABEL="1894">
+
+      <mets:div ID="log001" TYPE="yearTitle" LABEL="Jahrestitelblatt" DMDID="DMD1" ADMID="ABO">
+        <mets:div TYPE="page" ORDER="1" LABEL="Seite 1" FILEID="file_clk1894_0005"/>
+        <mets:div TYPE="page" ORDER="2" LABEL="Seite 2" FILEID="file_clk1894_0006"/>
+        <mets:div TYPE="page" ORDER="3" LABEL="Seite 3" FILEID="file_clk1894_0007"/>
+        <mets:div TYPE="page" ORDER="4" LABEL="Seite 4" FILEID="file_clk1894_0008"/>
+      </mets:div>
+
+      <mets:div ID="log002" TYPE="nameIndex" LABEL="Alphabetisches Namensverzeichnis" DMDID="DMD1" ADMID="ABO">
+        <mets:div TYPE="page" ORDER="1" LABEL="Seite 1" FILEID="file_clk1894_0009"/>
+        <mets:div TYPE="page" ORDER="2" LABEL="Seite 2" FILEID="file_clk1894_0010"/>
+        <mets:div TYPE="page" ORDER="3" LABEL="Seite 3" FILEID="file_clk1894_0011"/>
+        <mets:div TYPE="page" ORDER="4" LABEL="Seite 4" FILEID="file_clk1894_0012"/>
+        <!-- Wiederhole für alle Seiten des Alph. Namensverzeichnisses -->
+        <!-- .... -->
+      </mets:div>
+
+      <mets:div ID="log003" TYPE="issue" LABEL="1. Februar 1894" DMDID="DMD1" ADMID="ABO">
+        <mets:div TYPE="page" ORDER="1" LABEL="Titelblatt" FILEID="file_clk18940201_0111"/>
+        <mets:div TYPE="page" ORDER="2" LABEL="Seite 2" FILEID="file_clk18940201_0112"/>
+      </mets:div>
+
+      <mets:div  ID="log004" TYPE="issue" LABEL="10. Februar 1894" DMDID="DMD2" ADMID="ABO">
+        <mets:div TYPE="page" ORDER="1" LABEL="Titelblatt" FILEID="file_clk18940201_0113"/>
+        <mets:div TYPE="page" ORDER="2" LABEL="Seite 2" FILEID="file_clk18940201_0114"/>
+      </mets:div>
+        
+        <!-- repeat for all issues -->
+        <!-- ... -->
+   
+    </mets:div>
+
+	</mets:structMap>
+
+  <!-- Physische Strukturabbildung-->
+  <mets:structMap TYPE="PHYSICAL">
+    
+  
+    <mets:div ID="physical003" TYPE="physSequence">
+			
+      <!-- Erste Seite (Titelblatt erste Ausgabe aus dem Barcode-->
+      <mets:div TYPE="page" ID="PHYSICAL_clk18940201_0111" ORDER="1"><!-- ID der physischen Datei wird hier mit ID definiert -->
+				<mets:fptr FILEID="clk18940201_0111" />
+			</mets:div>
+			
+      <mets:div TYPE="page" ID="PHYSICAL_clk18940201_0112" ORDER="2">
+				<mets:fptr FILEID="clk18940201_0112" />
+			</mets:div>
+
+      <mets:div TYPE="page" ID="PHYSICAL_clk18940201_0113" ORDER="3">
+				<mets:fptr FILEID="clk18940201_0113" />
+			</mets:div>
+
+      <mets:div TYPE="page" ID="PHYSICAL_clk18940201_0114" ORDER="4">
+				<mets:fptr FILEID="clk18940201_0114" />
+			</mets:div>
+
+      <!-- Hier für alle weiteren Seiten wiederholen -->
+      <!-- .... -->
+
+    </mets:div> 
+  </mets:structMap>
+
+  <!-- Verknüpft logische und physische Struktur -->
+  <mets:structLink>
+		<mets:smLink xlink:from="log001" xlink:to="physical001" />
+		<mets:smLink xlink:from="" xlink:to="" />
+    <mets:smLink xlink:from="" xlink:to="" />
+		<!-- ... -->
+		<!-- ... -->
+    <!-- repeat for all pages -->
+  </mets:structLink>
+  
+  <!-- Administrative Metadaten (Technische Metadaten, Rechte, ... -->
+  <mets:amdSec>
+
+    <!-- Rechtekennzeichnung-->
+    <!-- Muss noch überarbeitet werden -->
+    <mets:rightsMD ID="ÖNB">
+      <mets:mdWrap MDTYPE="MODS">
+        <mets:xmlData>
+          <mods:mods>
+            <mods:accessCondition type="use and reproduction">Urheber: ÖNB</mods:accessCondition>
+          </mods:mods>
+        </mets:xmlData>
+      </mets:mdWrap>
+    </mets:rightsMD>
+    <mets:rightsMD ID="ABO">
+      <mets:mdWrap MDTYPE="MODS">
+        <mets:xmlData>
+          <mods:mods>
+            <mods:accessCondition type="use and reproduction">Urheber: Google</mods:accessCondition>
+          </mods:mods>
+        </mets:xmlData>
+      </mets:mdWrap>
+    </mets:rightsMD>
+
+    <!-- für DFG-Viewer erforderlich - obsolet? -->
+    <mets:digiprovMD ID="TMD0">
+			<mets:mdWrap MIMETYPE="text/xml" MDTYPE="OTHER" OTHERMDTYPE="DVLINKS">
+				<mets:xmlData>
+					<dv:links xmlns:dv="http://dfg-viewer.de/">
+						<dv:reference>https://anno.onb.ac.at/</dv:reference>
+						<dv:presentation>https://path.to/+Z329209808</dv:presentation>
+					</dv:links>
+				</mets:xmlData>
+			</mets:mdWrap>
+		</mets:digiprovMD>
+
+    <!-- Technische Metadaten Seite 9-->
+    <mets:techMD ID="MIX0111" >
+        <mets:mdWrap MDTYPE="MIX">
+          <mets:xmlData>
+            <mix:mix>
+              <mix:BasicDigitalObjectInformation>
+                <mix:Format>image/jp2</mix:Format>
+                <mix:FormatVersion>2.0</mix:FormatVersion>
+                <mix:Compression>JPEG2000</mix:Compression>
+                <mix:DateTimeCreated>2025-04-10T14:27:36</mix:DateTimeCreated>
+                <mix:CreatingApplication>
+                  <mix:CreatingApplicationName>Example Scanner</mix:CreatingApplicationName>
+                  <mix:CreatingApplicationVersion>1.0</mix:CreatingApplicationVersion>
+                  <mix:CreatingApplicationManufacturer>Example Manufacturer</mix:CreatingApplicationManufacturer>
+                </mix:CreatingApplication>
+                <mix:ImageProducer>
+                  <mix:ImageProducerName>Scanagent Max Mustermann</mix:ImageProducerName>
+                  <mix:ImageProducerRole>Scanner Operator</mix:ImageProducerRole>
+                </mix:ImageProducer>
+                <mix:ImageProducer>
+                  <mix:ImageProducerName>Example Publisher</mix:ImageProducerName>
+                  <mix:ImageProducerRole>Copyright Holder</mix:ImageProducerRole>
+                </mix:ImageProducer>
+                <mix:ImageAssessmentMetadata>
+                  <mix:SpatialMetrics>
+                    <mix:ImageWidth>3000</mix:ImageWidth>
+                    <mix:ImageHeight>4000</mix:ImageHeight>
+                    <mix:ImageSize>5000000</mix:ImageSize>
+                  </mix:SpatialMetrics>
+                  <mix:ImageColorEncoding>
+                    <mix:BitsPerSample>24</mix:BitsPerSample>
+                    <mix:ColorSpace>RGB</mix:ColorSpace>
+                    <mix:ColorProfileName>sRGB IEC61966-2.1</mix:ColorProfileName>
+                  </mix:ImageColorEncoding>
+                  <mix:ImageResolution>
+                    <mix:XSamplingFrequency>300</mix:XSamplingFrequency>
+                    <mix:YSamplingFrequency>300</mix:YSamplingFrequency>
+                  </mix:ImageResolution>
+                </mix:ImageAssessmentMetadata>
+              </mix:BasicDigitalObjectInformation>
+            </mix:mix>
+          </mets:xmlData>
+        </mets:mdWrap>
+      </mets:techMD>
+    <!-- Seite 10 -->
+    <mets:techMD ID="MIX0111">
+        <mets:mdWrap MDTYPE="MIX">
+          <mets:xmlData>
+            <mix:mix>
+              <mix:BasicDigitalObjectInformation>
+                <mix:Format>image/jp2</mix:Format>
+                <mix:FormatVersion>2.0</mix:FormatVersion>
+                <mix:Compression>JPEG2000</mix:Compression>
+                <mix:DateTimeCreated>2025-04-10T14:27:36</mix:DateTimeCreated>
+                <mix:CreatingApplication>
+                  <mix:CreatingApplicationName>Example Scanner</mix:CreatingApplicationName>
+                  <mix:CreatingApplicationVersion>1.0</mix:CreatingApplicationVersion>
+                  <mix:CreatingApplicationManufacturer>Example Manufacturer</mix:CreatingApplicationManufacturer>
+                </mix:CreatingApplication>
+                <mix:ImageProducer>
+                  <mix:ImageProducerName>Scanagent Max Mustermann</mix:ImageProducerName>
+                  <mix:ImageProducerRole>Scanner Operator</mix:ImageProducerRole>
+                </mix:ImageProducer>
+                <mix:ImageProducer>
+                  <mix:ImageProducerName>Example Publisher</mix:ImageProducerName>
+                  <mix:ImageProducerRole>Copyright Holder</mix:ImageProducerRole>
+                </mix:ImageProducer>
+                <mix:ImageAssessmentMetadata>
+                  <mix:SpatialMetrics>
+                    <mix:ImageWidth>3000</mix:ImageWidth>
+                    <mix:ImageHeight>4000</mix:ImageHeight>
+                    <mix:ImageSize>5230001</mix:ImageSize>
+                  </mix:SpatialMetrics>
+                  <mix:ImageColorEncoding>
+                    <mix:BitsPerSample>24</mix:BitsPerSample>
+                    <mix:ColorSpace>RGB</mix:ColorSpace>
+                    <mix:ColorProfileName>sRGB IEC61966-2.1</mix:ColorProfileName>
+                  </mix:ImageColorEncoding>
+                  <mix:ImageResolution>
+                    <mix:XSamplingFrequency>300</mix:XSamplingFrequency>
+                    <mix:YSamplingFrequency>300</mix:YSamplingFrequency>
+                  </mix:ImageResolution>
+                </mix:ImageAssessmentMetadata>
+              </mix:BasicDigitalObjectInformation>
+            </mix:mix>
+          </mets:xmlData>
+        </mets:mdWrap>
+      </mets:techMD>
+    <!-- Repeat for other pages -->
+    <!-- .... -->
+
+    <!-- Technische Metadaten ALTO.XML zur Seite 9 -->
+    <mets:techMD ID="ALTO0009">
+        <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="ALTO">
+          <mets:xmlData>
+            <alto:alto xmlns:alto="http://www.loc.gov/standards/alto/ns-v4#">
+              <alto:Description>
+                <alto:MeasurementUnit>mm10</alto:MeasurementUnit>
+                <alto:sourceImageInformation>
+                  <alto:fileName>/rep/+Z329209808/00000009.jp2</alto:fileName>
+                </alto:sourceImageInformation>
+                <alto:OCRProcessing ID="OCR1">
+                  <alto:ocrProcessingStep>
+                    <alto:processingSoftware>
+                      <alto:softwareName>ABBYY</alto:softwareName>
+                      <alto:softwareVersion>1.0</alto:softwareVersion>
+                    </alto:processingSoftware>
+                  </alto:ocrProcessingStep>
+                </alto:OCRProcessing>
+              </alto:Description>
+            </alto:alto>
+          </mets:xmlData>
+        </mets:mdWrap>
+      </mets:techMD>
+      <!-- Technische Metadaten ALTO.XML zur Seite 9 -->
+      <mets:techMD ID="ALTO0010">
+        <mets:mdWrap MDTYPE="OTHER" OTHERMDTYPE="ALTO">
+          <mets:xmlData>
+            <alto:alto xmlns:alto="http://www.loc.gov/standards/alto/ns-v4#">
+              <alto:Description>
+                <alto:MeasurementUnit>mm10</alto:MeasurementUnit>
+                <alto:sourceImageInformation>
+                  <alto:fileName>/rep/+Z329209808/00000009.jp2</alto:fileName>
+                </alto:sourceImageInformation>
+                <alto:OCRProcessing ID="OCR1">
+                  <alto:ocrProcessingStep>
+                    <alto:processingSoftware>
+                      <alto:softwareName>ABBYY</alto:softwareName>
+                      <alto:softwareVersion>1.0</alto:softwareVersion>
+                    </alto:processingSoftware>
+                  </alto:ocrProcessingStep>
+                </alto:OCRProcessing>
+              </alto:Description>
+            </alto:alto>
+          </mets:xmlData>
+        </mets:mdWrap>
+      </mets:techMD>
+      <!-- Ab hier für alle weiteren Altos wiederholen -->
+      <!-- .... -->
+  </mets:amdSec>
+</mets:mets>

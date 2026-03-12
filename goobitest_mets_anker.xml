@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Modified via XSLT-->
+<mets:mets xmlns:mets="http://www.loc.gov/METS/" xmlns:dv="http://dfg-viewer.de/" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OBJID="22" xsi:schemaLocation="http://www.loc.gov/standards/premis/ http://www.loc.gov/standards/premis/v2/premis-v2-0.xsd http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-7.xsd http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd http://www.loc.gov/standards/mix/ http://www.loc.gov/standards/mix/mix.xsd">
+  <mets:metsHdr CREATEDATE="2026-01-21T08:19:12Z">
+    <mets:agent OTHERTYPE="SOFTWARE" ROLE="CREATOR" TYPE="OTHER">
+      <mets:name>Goobi - e8c3b4a333f3ffc60d5b8d60ac3f64741efc81e9 - 2025-07-14 09:01</mets:name>
+    </mets:agent>
+  </mets:metsHdr>
+  <mets:dmdSec ID="DMDLOG_0000">
+    <mets:mdWrap MDTYPE="MODS">
+      <mets:xmlData>
+        <mods:mods>
+          <mods:classification authority="ivdcc">General</mods:classification>
+          <mods:recordInfo>
+            <mods:recordIdentifier source="zdb-ppn">990048550920603338</mods:recordIdentifier>
+          </mods:recordInfo>
+          <mods:identifier type="PPNanalog">+Z311008309</mods:identifier>
+          <mods:titleInfo>
+            <mods:title>Sport-Telegraf</mods:title>
+          </mods:titleInfo>
+          <mods:language>
+            <mods:languageTerm authority="iso639-2b" type="code">ger</mods:languageTerm>
+          </mods:language>
+          <mods:originInfo eventType="publication">
+            <mods:place>
+              <mods:placeTerm type="text">Wien</mods:placeTerm>
+            </mods:place>
+          </mods:originInfo>
+          <mods:originInfo>
+            <mods:place>
+              <mods:placeTerm type="text">Prunksaal</mods:placeTerm>
+            </mods:place>
+            <mods:publisher>Österreichische Nationalbibliothek</mods:publisher>
+            <mods:edition>[Electronic ed.]</mods:edition>
+            <mods:dateCaptured encoding="iso8601">2025</mods:dateCaptured>
+          </mods:originInfo>
+          <mods:physicalDescription>
+            <mods:digitalOrigin>reformatted digital</mods:digitalOrigin>
+          </mods:physicalDescription>
+          <mods:relatedItem type="original">
+            <mods:identifier type="zdb">+Z311008309</mods:identifier>
+          </mods:relatedItem>
+          <mods:identifier type="zdb">2334714-4</mods:identifier>
+        </mods:mods>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:dmdSec>
+  <mets:amdSec ID="AMD">
+    <mets:rightsMD ID="RIGHTS">
+      <mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVRIGHTS">
+        <mets:xmlData>
+          <dv:rights>
+            <dv:owner>Example Library</dv:owner>
+            <dv:ownerLogo>http://www.example.net/mylogo.png</dv:ownerLogo>
+            <dv:ownerSiteURL>http://www.example.net</dv:ownerSiteURL>
+            <dv:ownerContact>mailto:digitisation@example.net</dv:ownerContact>
+            <dv:sponsorSiteURL>info@intranda.com</dv:sponsorSiteURL>
+          </dv:rights>
+        </mets:xmlData>
+      </mets:mdWrap>
+    </mets:rightsMD>
+    <mets:digiprovMD ID="DIGIPROV">
+      <mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVLINKS">
+        <mets:xmlData>
+          <dv:links>
+            <dv:reference>http://catalog.example.net/A?function=search&amp;request=990048550920603338</dv:reference>
+            <dv:presentation>http://presentation.example.net/ppnresolver?id=990048550920603338</dv:presentation>
+          </dv:links>
+        </mets:xmlData>
+      </mets:mdWrap>
+    </mets:digiprovMD>
+  </mets:amdSec>
+  <mets:structMap TYPE="LOGICAL">
+    <mets:div ADMID="AMD" DMDID="DMDLOG_0000" ID="LOG_0000" LABEL="Sport-Telegraf" TYPE="newspaper">
+      <mets:div ID="LOG_0001" LABEL="Sport-Telegraf" ORDER="2" TYPE="volume">
+        <mets:mptr LOCTYPE="URL" xlink:href="http://presentation.example.net/sourcefile?id=990048550920603338_1" />
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+</mets:mets>

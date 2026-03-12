@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:xlink="http://www.w3.org/1999/xlink" OBJID="GrazerTagblattCollection" LABEL="Grazer Tagblatt Collection" TYPE="text">
+  <mets:dmdSec ID="DMD1">
+    <mets:mdWrap MDTYPE="MODS">
+      <mets:xmlData>
+        <mods:mods>
+          <mods:titleInfo>
+            <mods:title>Curliste Karlsbad</mods:title>
+          </mods:titleInfo>
+          <mods:originInfo>
+            <mods:dateIssued>1857</mods:dateIssued>
+            <mods:dateIssued>1918</mods:dateIssued>
+            <mods:issuance>täglich</mods:issuance>
+            <mods:place>
+              <mods:placeTerm type="text">Karlovy Vary (Karlsbad) </mods:placeTerm>
+            </mods:place>
+          </mods:originInfo>
+          <mods:note type="imprint">Impressum: Franieck</mods:note>
+          <mods:publisher>Karlsbad: Verl. d. Stadtgemeinde</mods:publisher>
+          <mods:subject>
+            <mods:topic>Tageszeitung</mods:topic>
+          </mods:subject>
+        </mods:mods>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:dmdSec>
+  <mets:structMap TYPE="logical">
+    <mets:div TYPE="newspaper" LABEL="Curliste Karlsbad">
+      <mets:div TYPE="volume" LABEL=" 1">
+        <mets:mptr xlink:href="/path/to/+Z329209808.xml" LOCTYPE="URL"/>
+      </mets:div>
+      <mets:div TYPE="volume" LABEL="Volume 2">
+        <mets:mptr xlink:href="/path/to/+Z130511600.xml" LOCTYPE="URL"/>
+      </mets:div>
+      <mets:div TYPE="volume" LABEL="Volume 3">
+        <mets:mptr xlink:href="/path/to/+Z130511405.xml" LOCTYPE="URL"/>
+      </mets:div>
+      <!-- ... -->
+      <!-- Weitere Barcodes -->
+      <!-- ... -->
+    </mets:div>
+  </mets:structMap>
+</mets:mets>
